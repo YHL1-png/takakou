@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个性化导学 - Takakou</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="page-title">📚 个性化导学</h1>
+        <p class="page-desc">AI导学智能体根据您的画像与短板生成个性化学习路径</p>
+
+        <div class="card" style="margin-bottom:24px">
+            <div id="resume-info" style="color:var(--color-secondary)">📌 加载中...</div>
+        </div>
+
+        <div id="task-list"></div>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/page.js"></script>
+    <script>
+        initLearning();
+    </script>
+</body>
+</html>

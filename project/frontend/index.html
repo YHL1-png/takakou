@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takakou - AI智能体专业技术自主学习平台</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- ACG 装饰层：承载二次元AI学习助手人物立绘，z-index低于内容层 -->
+    <div class="acg-decoration"></div>
+
+    <div class="container">
+        <div style="text-align:center;padding:40px 0">
+            <h1 class="page-title" style="font-size:36px">🌸 Takakou AI智能体专业技术自主学习平台</h1>
+            <p class="page-desc" style="font-size:16px">基于AI多智能体协同的个性化技术学习系统 · 让学习更智能更高效</p>
+            <div id="user-info" style="margin-bottom:32px"></div>
+        </div>
+
+        <!-- ACG 欢迎横幅：人物小表情 + 对话气泡 + 欢迎文字 -->
+        <section id="welcome-banner" class="welcome-banner"></section>
+
+        <!-- 今日学习打卡卡片：日期 + 学习建议 + 完成状态 -->
+        <section id="checkin-card" class="checkin-card"></section>
+
+        <!-- 学习进度概览：4项进度（职业测评/技能图谱/学习笔记/智能答疑） -->
+        <section id="progress-overview" class="progress-overview"></section>
+
+        <!-- 最近笔记预览：展示用户最近保存的笔记 -->
+        <section id="note-preview" class="note-preview"></section>
+
+        <div class="grid-3">
+            <a href="/assessment.html" class="card feature-card">
+                <div class="icon">📝</div>
+                <div class="title">职业测评</div>
+                <div class="desc">填写问卷，AI生成三维用户画像</div>
+            </a>
+            <a href="/skill_graph.html" class="card feature-card">
+                <div class="icon">🌳</div>
+                <div class="title">技能图谱</div>
+                <div class="desc">可视化岗位技能树，标记掌握状态</div>
+            </a>
+            <a href="/learning.html" class="card feature-card">
+                <div class="icon">📚</div>
+                <div class="title">个性化导学</div>
+                <div class="desc">AI生成学习路径，任务推送断点续学</div>
+            </a>
+            <a href="/qa.html" class="card feature-card">
+                <div class="icon">💬</div>
+                <div class="title">智能答疑</div>
+                <div class="desc">专业技术问答，知识库检索答疑</div>
+            </a>
+            <a href="/report.html" class="card feature-card">
+                <div class="icon">📊</div>
+                <div class="title">学习报告</div>
+                <div class="desc">阶段测评复盘，可视化学习报告</div>
+            </a>
+            <div class="card feature-card">
+                <div class="icon">🤖</div>
+                <div class="title">多智能体协同</div>
+                <div class="desc">测评·导学·答疑·评估4个AI智能体</div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top:32px">
+            <div class="card-title">🔧 平台特性</div>
+            <div class="grid-4">
+                <div><span class="tag tag-pink">B站ACG风格</span></div>
+                <div><span class="tag tag-blue">FastAPI后端</span></div>
+                <div><span class="tag tag-green">SQLite本地数据库</span></div>
+                <div><span class="tag tag-pink">ECharts可视化</span></div>
+                <div><span class="tag tag-blue">JWT鉴权</span></div>
+                <div><span class="tag tag-green">bcrypt加密</span></div>
+                <div><span class="tag tag-pink">PyInstaller打包</span></div>
+                <div><span class="tag tag-blue">一键启动</span></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/page.js"></script>
+    <script>
+        initIndexEnhanced();
+    </script>
+</body>
+</html>

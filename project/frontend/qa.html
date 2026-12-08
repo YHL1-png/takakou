@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能答疑 - Takakou</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="page-title">💬 智能答疑</h1>
+        <p class="page-desc">AI答疑智能体为您解答专业技术问题 · 支持对话上下文</p>
+
+        <div class="card" style="padding:0;overflow:hidden">
+            <div id="chat-container" class="chat-container" style="min-height:400px;max-height:500px;overflow-y:auto"></div>
+            <div style="display:flex;gap:12px;padding:16px;border-top:1px solid var(--color-border)">
+                <input type="text" class="input" id="question-input" placeholder="输入您的技术问题..." style="flex:1">
+                <button class="btn btn-primary" id="send-btn">发送</button>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+            <div class="card-title">💡 试试问我</div>
+            <div>
+                <span class="tag tag-pink" style="cursor:pointer" onclick="document.getElementById('question-input').value='FastAPI是什么？'">FastAPI是什么？</span>
+                <span class="tag tag-blue" style="cursor:pointer" onclick="document.getElementById('question-input').value='如何实现依赖注入？'">如何实现依赖注入？</span>
+                <span class="tag tag-green" style="cursor:pointer" onclick="document.getElementById('question-input').value='SQL基本查询语句有哪些？'">SQL基本查询</span>
+                <span class="tag tag-pink" style="cursor:pointer" onclick="document.getElementById('question-input').value='Python异步编程怎么用？'">Python异步编程</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/page.js"></script>
+    <script>
+        initQA();
+    </script>
+</body>
+</html>

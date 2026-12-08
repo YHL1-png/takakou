@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>笔记历史 - Takakou</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="page-title">📚 笔记历史</h1>
+        <p class="page-desc">查看已保存的学习笔记 · 点击卡片查看详情</p>
+
+        <div style="margin-bottom:16px">
+            <a href="/note.html" class="btn btn-primary">✏️ 写新笔记</a>
+        </div>
+
+        <div id="note-list"></div>
+
+        <div id="pagination" style="text-align:center;margin-top:24px"></div>
+    </div>
+
+    <!-- 笔记详情弹窗 -->
+    <div class="overlay" onclick="closeNoteDetail()"></div>
+    <div class="skill-detail-panel" id="note-detail-panel"></div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/page.js"></script>
+    <script>
+        initNoteHistory();
+    </script>
+</body>
+</html>

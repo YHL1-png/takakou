@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>职业测评 - Takakou</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1 class="page-title">📝 职业测评</h1>
+        <p class="page-desc">填写问卷，AI测评智能体将为您生成三维用户画像</p>
+        <div id="content"></div>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/chart.js"></script>
+    <script src="/js/page.js"></script>
+    <script>
+        initAssessment();
+    </script>
+</body>
+</html>

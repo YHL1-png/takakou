@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技能图谱 - Takakou</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1 class="page-title">🌳 技能图谱</h1>
+        <p class="page-desc">可视化岗位技能树 · 粉色=已掌握 · 蓝色=学习中 · 灰色=未学习 · 点击节点查看详情</p>
+
+        <div class="card">
+            <div id="skill-tree" class="chart-container" style="min-height:500px"></div>
+        </div>
+
+        <div class="grid-3" style="margin-top:24px">
+            <div class="card" style="text-align:center">
+                <div style="font-size:24px">🟣</div>
+                <div>已掌握</div>
+            </div>
+            <div class="card" style="text-align:center">
+                <div style="font-size:24px">🔵</div>
+                <div>学习中</div>
+            </div>
+            <div class="card" style="text-align:center">
+                <div style="font-size:24px">⚪</div>
+                <div>未学习</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 技能详情弹窗 -->
+    <div class="overlay" onclick="closeSkillDetail()"></div>
+    <div class="skill-detail-panel"></div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/chart.js"></script>
+    <script src="/js/page.js"></script>
+    <script>
+        initSkillGraph();
+    </script>
+</body>
+</html>

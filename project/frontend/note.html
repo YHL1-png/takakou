@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学习笔记AI总结 - Takakou</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="page-title">📝 学习笔记AI总结</h1>
+        <p class="page-desc">输入学习笔记，AI自动生成摘要与核心知识点清单 · 支持保存与历史查看</p>
+
+        <div class="card">
+            <div class="card-title">✏️ 笔记输入</div>
+            <textarea id="note-input" class="input" rows="10" placeholder="在此输入您的学习笔记内容...&#10;&#10;例如：今天学习了FastAPI框架的基础知识，包括路由定义、依赖注入、请求参数校验等。FastAPI是一个现代的Python Web框架，基于Pydantic进行数据校验，性能优异..." style="width:100%;resize:vertical;margin-top:12px;font-family:inherit"></textarea>
+            <div style="display:flex;gap:12px;margin-top:16px">
+                <button class="btn btn-primary" id="summarize-btn">AI总结</button>
+                <button class="btn btn-outline" id="clear-btn">清空</button>
+                <a href="/note_history.html" class="btn btn-secondary" style="margin-left:auto">查看历史笔记</a>
+            </div>
+        </div>
+
+        <div class="card" id="result-area" style="margin-top:24px;display:none">
+            <div class="card-title">🤖 AI总结结果</div>
+
+            <div style="margin-top:16px">
+                <div style="font-weight:bold;color:var(--color-secondary);margin-bottom:8px">📋 摘要</div>
+                <div id="summary-text" style="background:var(--color-bg);padding:16px;border-radius:8px;line-height:1.8;white-space:pre-wrap"></div>
+            </div>
+
+            <div style="margin-top:20px">
+                <div style="font-weight:bold;color:var(--color-secondary);margin-bottom:8px">🔑 核心知识点</div>
+                <div id="key-points-list" style="display:flex;flex-wrap:wrap;gap:4px"></div>
+            </div>
+
+            <div style="margin-top:24px;text-align:center">
+                <button class="btn btn-primary" id="save-btn" disabled>保存笔记</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/page.js"></script>
+    <script>
+        initNote();
+    </script>
+</body>
+</html>

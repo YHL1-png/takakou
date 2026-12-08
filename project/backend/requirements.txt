@@ -1,0 +1,24 @@
+# ==================================================================
+# Takakou 后端 Python 依赖清单
+# 用于 pip install 与 PyInstaller 打包
+# ==================================================================
+
+# Web 框架
+fastapi==0.115.6          # FastAPI Web 框架，用于构建 RESTful API
+uvicorn==0.34.0           # ASGI 服务器，用于运行 FastAPI 应用
+
+# 数据校验
+pydantic==2.10.4          # 数据模型校验，FastAPI 内置依赖
+
+# JWT 鉴权
+python-jose==3.4.0        # JWT Token 生成与校验
+# cryptography==43.0.7    # python-jose 加密后端（如需 RSA 算法可取消注释）
+
+# 密码加密
+bcrypt==4.2.1             # bcrypt 密码哈希加密（注意：使用4.x版本，不依赖passlib）
+
+# HTTP 请求（测试用）
+requests==2.32.3          # HTTP 客户端，用于接口测试脚本
+
+# 打包工具
+pyinstaller==6.11.1       # PyInstaller 打包工具，将 Python 程序打包为独立 exe
